@@ -90,7 +90,7 @@ class ProfilePage(ctk.CTk):
         self.new_picture_path = None  # local path of a newly-picked photo
 
         ctk.set_appearance_mode("dark")
-        self.title("AI Diet Chart & Nutrition Calculator — Profile")
+        self.title("NutriApp — Profile")
         self.configure(fg_color=COLOR_BG)
         self.minsize(MIN_W, MIN_H)
         self.resizable(True, True)

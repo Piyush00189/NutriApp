@@ -228,7 +228,7 @@ class HelpContactPage(ctk.CTk):
         self._trouble_bodies = {}
 
         ctk.set_appearance_mode("dark")
-        self.title("AI Diet Chart & Nutrition Calculator — Help & Contact")
+        self.title("NutriApp — Help & Contact")
         self.configure(fg_color=COLOR_BG)
         self.minsize(MIN_W, MIN_H)
         self.resizable(True, True)

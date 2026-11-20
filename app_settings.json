@@ -1,4 +1,8 @@
 {
   "auto_generate_ai_tips": true,
-  "daily_water_reminder": true
+  "daily_water_reminder": true,
+  "notif_meal_reminders": true,
+  "notif_water_reminders": true,
+  "notif_workout_reminders": true,
+  "notif_diet_schedule": true
 }

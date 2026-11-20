@@ -57,7 +57,7 @@ class FaceLoginPage(ctk.CTk):
         self._last_frame = None
 
         ctk.set_appearance_mode("dark")
-        self.title("AI Diet Chart & Nutrition Calculator — Face ID Login")
+        self.title("NutriApp — Face ID Login")
         self.configure(fg_color=COLOR_BG)
         self._center_window(WINDOW_W, WINDOW_H)
         self.resizable(False, False)

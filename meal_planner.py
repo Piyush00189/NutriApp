@@ -62,7 +62,7 @@ class MealPlannerPage(ctk.CTk):
         self.original_values = {}  # (day, meal_type) -> str (what's currently saved in MySQL)
 
         ctk.set_appearance_mode("dark")
-        self.title("AI Diet Chart & Nutrition Calculator — Meal Planner")
+        self.title("NutriApp — Meal Planner")
         self.configure(fg_color=COLOR_BG)
         self.minsize(MIN_W, MIN_H)
         self.resizable(True, True)

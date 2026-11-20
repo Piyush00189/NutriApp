@@ -93,7 +93,7 @@ class NotificationsPage(ctk.CTk):
         self.pref_vars = {}
 
         ctk.set_appearance_mode("dark")
-        self.title("AI Diet Chart & Nutrition Calculator — Notifications")
+        self.title("NutriApp — Notifications")
         self.configure(fg_color=COLOR_BG)
         self.minsize(MIN_W, MIN_H)
         self.resizable(True, True)

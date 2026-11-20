@@ -70,7 +70,7 @@ class LoginPage(ctk.CTk):
         self.scale = self.win_w / BASE_W
 
         ctk.set_appearance_mode("dark")
-        self.title("AI Diet Chart & Nutrition Calculator — Login")
+        self.title("NutriApp — Login")
         self.configure(fg_color=COLOR_BG)
         self.minsize(MIN_W, MIN_H)
         self.resizable(True, True)

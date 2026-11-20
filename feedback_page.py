@@ -67,7 +67,7 @@ class FeedbackPage(ctk.CTk):
         self.star_buttons = []
 
         ctk.set_appearance_mode("dark")
-        self.title("AI Diet Chart & Nutrition Calculator — Feedback")
+        self.title("NutriApp — Feedback")
         self.configure(fg_color=COLOR_BG)
         self.minsize(MIN_W, MIN_H)
         self.resizable(True, True)

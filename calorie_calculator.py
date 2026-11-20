@@ -144,7 +144,7 @@ class CalorieCalculatorPage(ctk.CTk):
         self._auto_check_job = None
 
         ctk.set_appearance_mode("dark")
-        self.title("AI Diet Chart & Nutrition Calculator — Daily Calorie Calculator")
+        self.title("NutriApp — Daily Calorie Calculator")
         self.configure(fg_color=COLOR_BG)
         self.minsize(MIN_W, MIN_H)
         self.resizable(True, True)

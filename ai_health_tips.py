@@ -164,7 +164,7 @@ class AIHealthTipsPage(ctk.CTk):
         self.on_back = on_back
 
         ctk.set_appearance_mode("dark")
-        self.title("AI Diet Chart & Nutrition Calculator — AI Health Tips")
+        self.title("NutriApp — AI Health Tips")
         self.configure(fg_color=COLOR_BG)
         self.minsize(MIN_W, MIN_H)
         self.resizable(True, True)

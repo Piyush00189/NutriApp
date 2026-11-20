@@ -106,7 +106,7 @@ class WaterCalculatorPage(ctk.CTk):
         self.current_ml = 0.0
 
         ctk.set_appearance_mode("dark")
-        self.title("AI Diet Chart & Nutrition Calculator — Water Intake Calculator")
+        self.title("NutriApp — Water Intake Calculator")
         self.configure(fg_color=COLOR_BG)
         self.minsize(MIN_W, MIN_H)
         self.resizable(True, True)

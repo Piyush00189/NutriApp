@@ -88,7 +88,7 @@ class ProgressTrackerPage(ctk.CTk):
         self._refresh_job = None
 
         ctk.set_appearance_mode("dark")
-        self.title("AI Diet Chart & Nutrition Calculator — Progress Tracker")
+        self.title("NutriApp — Progress Tracker")
         self.configure(fg_color=COLOR_BG)
         self.minsize(MIN_W, MIN_H)
         self.resizable(True, True)

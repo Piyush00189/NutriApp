@@ -48,7 +48,7 @@ class RegistrationPage(ctk.CTk):
         self.on_success = on_success
 
         ctk.set_appearance_mode("dark")
-        self.title("AI Diet Chart & Nutrition Calculator — Register")
+        self.title("NutriApp — Register")
         self.configure(fg_color=COLOR_BG)
         self.resizable(True, True)
 

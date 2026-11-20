@@ -55,7 +55,7 @@ class ForgotPasswordPage(ctk.CTk):
         self.verified_email = None
 
         ctk.set_appearance_mode("dark")
-        self.title("AI Diet Chart & Nutrition Calculator — Forgot Password")
+        self.title("NutriApp — Forgot Password")
         self.configure(fg_color=COLOR_BG)
         self.resizable(True, True)
 

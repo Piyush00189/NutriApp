@@ -261,7 +261,7 @@ class ExerciseRecommendationPage(ctk.CTk):
         self.on_back = on_back
 
         ctk.set_appearance_mode("dark")
-        self.title("AI Diet Chart & Nutrition Calculator — Exercise Recommendations")
+        self.title("NutriApp — Exercise Recommendations")
         self.configure(fg_color=COLOR_BG)
         self.minsize(MIN_W, MIN_H)
         self.resizable(True, True)

@@ -186,7 +186,7 @@ class NutritionCalculatorPage(ctk.CTk):
         self.table_rows = []  # list of dicts: {name, qty, **scaled nutrients}
 
         ctk.set_appearance_mode("dark")
-        self.title("AI Diet Chart & Nutrition Calculator — Nutrition Calculator")
+        self.title("NutriApp — Nutrition Calculator")
         self.configure(fg_color=COLOR_BG)
         self.minsize(MIN_W, MIN_H)
         self.resizable(True, True)

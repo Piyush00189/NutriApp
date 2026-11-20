@@ -497,7 +497,7 @@ class AdminDashboard(ctk.CTk):
         self.scale = self.win_w / BASE_W
 
         ctk.set_appearance_mode("dark")
-        self.title("AI Diet Chart & Nutrition Calculator — Admin Dashboard")
+        self.title("NutriApp — Admin Dashboard")
         self.configure(fg_color=COLOR_BG)
         # Start centered at the computed responsive size (used purely as a
         # fallback / pre-maximize geometry — see _maximize_window below,
