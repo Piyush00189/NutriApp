@@ -58,7 +58,6 @@ TECHNOLOGIES = [
 
 DEVELOPERS = [
     ("Piyush", "Full Stack Developer"),
-    ("Navdeep", "Full Stack Developer"),
 ]
 
 ACKNOWLEDGEMENTS = (
